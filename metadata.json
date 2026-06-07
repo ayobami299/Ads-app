@@ -1,0 +1,8 @@
+{
+  "name": "DevHub Utility Suite",
+  "description": "A premium collection of web developer utilities including text converters, JSON beautifiers, and live monetization simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
